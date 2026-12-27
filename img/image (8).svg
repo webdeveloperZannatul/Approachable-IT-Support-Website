@@ -1,0 +1,28 @@
+<svg viewBox="0 0 280 180" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                <defs><filter id="support-shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#173c63" flood-opacity=".09"></feDropShadow></filter></defs>
+                <circle cx="140" cy="95" r="67" stroke="#d5e1ed"></circle>
+                <circle cx="140" cy="95" r="48" stroke="#dce6ef"></circle>
+                <path d="M38 90h28m147 31h27M211 49h20" stroke="#c6d8e8" stroke-dasharray="3 4"></path>
+                <g filter="url(#support-shadow)">
+                  <rect x="67" y="49" width="146" height="96" rx="8" fill="#fff" stroke="#b9cde0"></rect>
+                  <rect x="73" y="55" width="134" height="80" rx="4" fill="#eef4fa"></rect>
+                  <path d="M75 72h130" stroke="#dce7f1"></path>
+                  <circle cx="83" cy="64" r="2" fill="#558bc3"></circle>
+                  <circle cx="90" cy="64" r="2" fill="#b8cce0"></circle>
+                  <circle cx="97" cy="64" r="2" fill="#b8cce0"></circle>
+                  <rect x="83" y="81" width="33" height="44" rx="4" fill="#d7e5f2"></rect>
+                  <rect x="124" y="82" width="69" height="7" rx="3" fill="#aac5df"></rect>
+                  <rect x="124" y="96" width="53" height="4" rx="2" fill="#ceddea"></rect>
+                  <rect x="124" y="107" width="62" height="4" rx="2" fill="#ceddea"></rect>
+                  <rect x="124" y="118" width="40" height="4" rx="2" fill="#ceddea"></rect>
+                  <path d="M56 145h168l-6 8H62l-6-8Z" fill="#fff" stroke="#b9cde0"></path>
+                  <path d="M123 145h34l-3 3h-28l-3-3Z" fill="#d3e1ee"></path>
+                </g>
+                <g filter="url(#support-shadow)">
+                  <rect x="177" y="29" width="51" height="43" rx="10" fill="#558bc3"></rect>
+                  <path d="m184 68-4 12 16-10" fill="#558bc3"></path>
+                  <path d="m191 49 7 7 13-14" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+                </g>
+                <rect x="52" y="112" width="27" height="27" rx="7" fill="white" stroke="#dce6ef"></rect>
+                <path d="M60 125h11m-5-5v10" stroke="#ca2128" stroke-width="1.6" stroke-linecap="round"></path>
+              </svg>
